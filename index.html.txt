@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+</head>
+<body>
+    <h1>Welcome to My First HTML Page</h1>
+    <p>Hello! This is my basic HTML page created for the GitHub & HTML assignment.</p>
+    
+    <h2>About This Page</h2>
+    <p>This page demonstrates the basic structure of an HTML document, including:</p>
+    <ul>
+        <li>DOCTYPE declaration</li>
+        <li>HTML root element</li>
+        <li>Head section with title and meta tags</li>
+        <li>Body section with headings, paragraphs, and lists</li>
+    </ul>
+    
+    <p>Created by: [QingYang Zhu]</p>
+    <p>Date: March 2026</p>
+</body>
+</html>
